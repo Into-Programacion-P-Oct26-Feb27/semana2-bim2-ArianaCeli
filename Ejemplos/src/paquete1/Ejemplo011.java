@@ -31,6 +31,16 @@ public class Ejemplo011 {
         
         // arreglo de tipo boleano
         boolean[] arreglo5 = new boolean[5];
+        
+        int tamaño = arreglo1.length;
+
+        //*
+        guardar la cantidad total de espacios elementos que tiene el arreglo
+        *//
+                
+
+        System.out.printf("%d\n", tamaño);
+
     }
 
 }
